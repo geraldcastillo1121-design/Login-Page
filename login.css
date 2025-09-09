@@ -1,0 +1,59 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:wght@400;500&display=swap);
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+    background-image: url(../img/bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.box-area {
+    width: 90%;
+    background-image: url(img/bgg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+::placeholder {
+    font-size: 16px;
+}
+.forget-password {
+    float: right;
+    font-size: 14px;
+    color: #3f4144;
+    text-decoration: none;
+    cursor: pointer;
+}
+.forget-password:hover {
+    text-decoration: underline;
+    color: #000;
+}
+.featured-image {
+    filter: drop-shadow(2px 4px 6px rgb(230, 61, 61));
+}
+
+@media only screen and (max-width: 768px) {
+
+    .box-area {
+        margin: 0 10px;
+    }
+    .left-box {
+        display: block;
+    }
+    .featured-image {
+        display: none;
+    }
+    .right-box {
+        padding: 20px;
+    }
+}
